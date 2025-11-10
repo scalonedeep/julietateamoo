@@ -1,2 +1,0 @@
-# julietateamoo
-amo a julietaa 
